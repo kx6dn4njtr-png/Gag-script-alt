@@ -1,0 +1,7 @@
+echo "# Gag-script-alt" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/kx6dn4njtr-png/Gag-script-alt.git
+git push -u origin main
